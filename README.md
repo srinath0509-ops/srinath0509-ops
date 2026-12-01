@@ -6,6 +6,7 @@ Turning raw data into dashboards and decisions. I build end-to-end analytics pro
 </p>
 
 <p align="center">
+  📧 <a href="mailto:skotha@student.gitam.edu">your.email@gmail.com</a> ·
   <a href="https://www.linkedin.com/in/kotha-sai-srinath-b55144322">LinkedIn</a> ·
   <a href="https://github.com/srinath0509-ops?tab=repositories">Repositories</a>
 </p>
@@ -16,7 +17,7 @@ Turning raw data into dashboards and decisions. I build end-to-end analytics pro
 
 - 🎓 3rd-year B.Tech CSE (Data Science) student at **GITAM University, Hyderabad** (2024–2028)
 - 📊 Focused on **data analytics, business intelligence and data visualization**
-- 🔍 Currently deepening **advanced SQL** and **time-series demand forecasting**
+- 🔍 Currently deepening **advanced SQL** and **Open CV**
 - 💼 **Open to Data Analytics / Data Science internships**
 
 ---
