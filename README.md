@@ -6,7 +6,7 @@ Turning raw data into dashboards and decisions. I build end-to-end analytics pro
 </p>
 
 <p align="center">
-  📧 <a href="mailto:skotha@student.gitam.edu">your.email@gmail.com</a> ·
+  📧 <a href="mailto:skotha@student.gitam.edu">Mail</a> ·
   <a href="https://www.linkedin.com/in/kotha-sai-srinath-b55144322">LinkedIn</a> ·
   <a href="https://github.com/srinath0509-ops?tab=repositories">Repositories</a>
 </p>
